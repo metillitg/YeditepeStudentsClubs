@@ -7,7 +7,7 @@ enum AppConfig {
     static let useDemoServices = false
 
     /// Spring Boot (Java) + MongoDB API adresi. Gerçek cihazda Mac'inizin yerel IP'sini, üretimde HTTPS adresini yazın.
-    static let apiBaseURL = URL(string: "http://172.20.10.9:3000/api")!
+    static let apiBaseURL = URL(string: "http://localhost:3000/api")!
 
     /// Öğrenci e-postaları `isim.soyisim@<alan adı>` biçimindedir (numara içermez).
     /// Doğru alan adını okul BİDB'si ile doğrulayın.
