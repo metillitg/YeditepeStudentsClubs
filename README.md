@@ -78,7 +78,7 @@ Kulüp hesapları yönetici uç noktasıyla açılır (`POST /api/admin/clubs`, 
 - **Öğrenci hesabı = okul e-postası.** Giriş `isim.soyisim@std.yeditepe.edu.tr` ile yapılır (kullanıcı yalnızca `isim.soyisim` yazarsa alan adı eklenir). Sunucu e-postayı istemciden değil **Firebase token'ından** okur, okul alan adı dışındakileri reddeder ve e-postası doğrulanmamış hesaplara veri vermez.
 - **Öğrenci numarası kullanıcının beyanıdır.** E-posta numarayı içermediği için numara kayıtta ayrı bir alandan girilir; sunucu bunu okul kayıtlarıyla doğrulayamaz. Numara tekildir (aynı numara ikinci bir hesaba verilmez), ancak biri başkasının numarasını önceden alabilir. Kesin eşleşme gerekiyorsa okuldan öğrenci listesi (veya numarayı veren bir kaynak) alınıp kayıtta karşılaştırılmalı. Yoklamayı kulüp QR ile alıyorsa numara değil hesap esas alınır; manuel numara girişi görevlinin sorumluluğundadır.
 - **Roller sunucuda.** Rol ve `clubId` MongoDB'deki kullanıcı kaydından okunur; istemci `clubId` gönderse bile etkinlik her zaman oturumdaki kulübe yazılır. Her kulüp yalnızca kendi etkinlik/başvuru/yoklamasına erişir.
-- **QR token'ları kısa ömürlü ve imzalıdır** (HMAC-SHA256): öğrenci QR'ı 60 sn, etkinlik QR'ı 30 sn'lik pencereler. Ekran görüntüsü paylaşılarak uzaktan yoklama verilemez. Manuel numara girişi kulüp görevlisinin sorumluluğundadır.
+- **QR token'ları kısa ömürlü ve imzalıdır** (HMAC-SHA256): öğrenci QR'ı 60 sn, etkinlik QR'ı 30 sn'lik pencereler. Manuel numara girişi kulüp görevlisinin sorumluluğundadır.
 - Girdiler sunucuda Bean Validation ile doğrulanır (uzunluk, biçim, `http(s)` bağlantı zorunluluğu).
 - Kulüp hesapları yönetici tarafından `POST /api/admin/clubs` ile açılır; herkese açık kulüp kaydı yoktur.
 
