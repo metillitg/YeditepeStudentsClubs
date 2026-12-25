@@ -1,4 +1,4 @@
-# Yeditepe Student Clubs
+# Student Club & Events
 
 Öğrencilerin tüm kulüplere tek uygulamadan ulaşıp etkinlik takvimini, kulüp açıklamalarını ve kaydolma formlarını görebildiği; kulüplerin de kendi etkinliklerini ve sayfalarını yönetebildiği iOS uygulaması.
 
