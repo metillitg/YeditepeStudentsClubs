@@ -119,16 +119,7 @@ Firebase kullanıcısını (e-postası doğrulanmış) ve MongoDB'de kulüp + ku
 - **Hata:** `{"error": "Türkçe mesaj"}` (zarfsız; 400 doğrulama, 401 oturum, 403 yetki, 404, 409 çift kayıt). Metinler `ErrorMessages` içindedir.
 - iOS tarafında zarf yalnızca `RemoteAPI.call` içinde açılır.
 
-## Testler
 
-```bash
-mvn test
-```
-
-MongoDB veya Firebase gerektirmez (servisler Mockito ile, web katmanı standalone MockMvc ile denenir):
-`QrTokenServiceTest`, `CurrentUserArgumentResolverTest`, `UserServiceTest`, `EventServiceTest`, `AttendanceServiceTest`,
-`JoinFormNormalizerTest`, `ApplicationServiceTest`, `PlanServiceTest`, `AccountServiceTest`, `ApiContractTest` (iOS'un beklediği JSON alan adları, ISO tarihleri, hata gövdesi).
-Not: Spring bağlamını gerçek MongoDB/Firebase ile ayağa kaldıran bir entegrasyon testi henüz yok.
 
 IntelliJ'in paketli JDK'sı (25) Mockito'nun ByteBuddy sürümünden yeni olduğundan `pom.xml`'de surefire'a
 `-Dnet.bytebuddy.experimental=true` eklendi; JDK 17/21'de zararsızdır.
