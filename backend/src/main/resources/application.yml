@@ -1,0 +1,28 @@
+server:
+  port: ${PORT:3000}
+
+spring:
+  application:
+    name: student-clubs-backend
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/yeditepe_clubs}
+      auto-index-creation: true
+
+springdoc:
+  # Üretimde SWAGGER_ENABLED=false ile kapatın.
+  api-docs:
+    enabled: ${SWAGGER_ENABLED:true}
+  swagger-ui:
+    enabled: ${SWAGGER_ENABLED:true}
+    operations-sorter: method
+    tags-sorter: alpha
+
+app:
+  # Öğrenci e-postası <öğrenciNo>@<bu alan adı> olmalı (iOS AppConfig.studentEmailDomain ile aynı).
+  student-email-domain: ${STUDENT_EMAIL_DOMAIN:std.yeditepe.edu.tr}
+  require-email-verification: ${REQUIRE_EMAIL_VERIFICATION:true}
+  # QR token'larını imzalayan gizli anahtar. Boşsa her başlangıçta rastgele üretilir (tek sunucu için).
+  token-secret: ${TOKEN_SECRET:}
+  # Boşsa /api/admin/** kapalıdır.
+  admin-key: ${ADMIN_KEY:}

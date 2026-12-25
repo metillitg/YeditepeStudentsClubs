@@ -1,0 +1,6 @@
+target/
+.env
+*.json.key
+serviceAccount*.json
+.idea/
+*.iml

@@ -1,0 +1,29 @@
+# macOS / Xcode
+.DS_Store
+xcuserdata/
+*.xcuserstate
+build/
+DerivedData/
+
+# Firebase istemci yapılandırması (proje kimliği ve API anahtarı içerir; herkese açık repoya konmaz)
+GoogleService-Info.plist
+
+# Gizli anahtarlar ve ortam dosyaları
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*adminsdk*.json
+serviceAccountKey.json
+*.p12
+*.p8
+*.pem
+*.mobileprovision
+
+# IntelliJ / Java derleme çıktıları (çalıştırma ayarlarında MONGODB_URI gibi gizli değerler olabilir)
+.idea/
+*.iml
+target/
+
+# Eski Node kalıntıları
+backend/node_modules/
