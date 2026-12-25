@@ -123,17 +123,3 @@ Ayrıntılar `backend/README.md` içindedir.
 
 Diğer: `Config/` — Info.plist (yerel geliştirme için ATS istisnası).
 
-## Test
-
-```bash
-cd backend && mvn test      # 77 test: servisler, QR token'ları, yetki çözücü, API JSON sözleşmesi ({data} zarfı dahil)
-```
-
-iOS tarafında şu an ayrı bir test hedefi yok; ViewModel mantığı bellek içi `DemoBackend` ile derlenip koşturularak denendi.
-
-## Bilinen sınırlar / sonraki adımlar
-
-- Backend henüz gerçek bir MongoDB/Firebase ile çalıştırılıp uçtan uca denenmedi (birim ve web-katmanı testleri geçiyor, Spring bağlamı hiç ayağa kaldırılmadı); ilk çalıştırmada küçük düzeltmeler gerekebilir.
-- iOS arayüzü simülatörde gözle doğrulanmadı; yalnızca derleme ve ViewModel mantığı denendi.
-- Bildirimler (etkinlik hatırlatma, çakışma uyarısı), takvime ekleme (EventKit) ve kulüp başvurularını onaylama/reddetme akışı henüz yok.
-- Yayına çıkmadan önce: HTTPS, `Config/Info.plist`'teki yerel ağ istisnasının kaldırılması, App Store için gizlilik bildirimi.
