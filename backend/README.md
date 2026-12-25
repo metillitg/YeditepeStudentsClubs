@@ -1,4 +1,4 @@
-# Yeditepe Student Clubs — Backend (Java / Spring Boot)
+# Student Club & Event Platform — Backend (Java / Spring Boot)
 
 iOS uygulamasının REST API'si. **Spring Boot 3 + MongoDB + Firebase Admin SDK** (Java 17+, Maven).
 Kimlik doğrulamayı Firebase yapar (iOS uygulaması Firebase Auth ile giriş yapar, ID token'ı `Authorization: Bearer` ile gönderir);
