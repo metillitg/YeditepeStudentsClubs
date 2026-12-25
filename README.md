@@ -1,4 +1,4 @@
-# Student Club & Events
+# Student Club & Event Platform
 
 Öğrencilerin tüm kulüplere tek uygulamadan ulaşıp etkinlik takvimini, kulüp açıklamalarını ve kaydolma formlarını görebildiği; kulüplerin de kendi etkinliklerini ve sayfalarını yönetebildiği iOS uygulaması.
 
