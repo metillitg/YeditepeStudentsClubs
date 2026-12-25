@@ -14,7 +14,7 @@ iOS uygulaması ──(Firebase ID token)──▶ Spring Boot API ──▶ Mon
 
 ## Hemen dene (demo modu)
 
-`AppConfig.useDemoServices = true` (varsayılan). Firebase ve sunucu gerekmez; veri bellekte tutulur.
+`AppConfig.useDemoServices = false` (varsayılan). Firebase ve sunucu gerekir; veri bellekte tutulmaz. False değeri true'ya çevrildiği zaman Firebase ve sunucuya gerek kalmadan demo modu kullanılabilir.
 
 1. `YeditepeStudentClubs.xcodeproj` dosyasını Xcode ile aç, bir simülatör seç, **Run**.
 2. Giriş ekranındaki "Demo bilgileri doldur" düğmesini kullan:
