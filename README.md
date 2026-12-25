@@ -49,7 +49,7 @@ Java 17+ (Maven ile) ve bir MongoDB (yerel veya Atlas) gerekir. Backend Spring B
 Ortam değişkenleri (tam liste: `backend/.env.example`):
 
 ```bash
-export MONGODB_URI='mongodb://127.0.0.1:27017/yeditepe_clubs'
+export MONGODB_URI='mongodb://localhost:27017/yeditepe_clubs'
 export GOOGLE_APPLICATION_CREDENTIALS='./serviceAccountKey.json'   # Firebase hizmet hesabı anahtarı
 export TOKEN_SECRET="$(openssl rand -hex 32)"                      # QR token imzası
 export STUDENT_EMAIL_DOMAIN='std.yeditepe.edu.tr'
